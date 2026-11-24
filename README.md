@@ -58,6 +58,6 @@ This portfolio reimagines the developer showcase as a **cinematic, scroll-driven
 
 <div align="center">
 
-Designed & Engineered with ❤️ by **Debashree Mal**
+Designed & Engineered by **Debashree Mal**
 
 </div>
